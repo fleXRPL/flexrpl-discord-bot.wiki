@@ -5,15 +5,15 @@ Welcome to the fleXRPL Discord Bot Wiki! This wiki serves as the central knowled
 ## Quick Navigation
 
 ### Core Documentation
-- [Bot Architecture](Bot-Architecture)
-- [Command Reference](Command-Reference)
-- [Webhook Integration](Webhook-Integration)
-- [Deployment Guide](Deployment-Guide)
+- [[Bot Architecture]] - Core system design and components
+- [[Command Reference]] - Detailed command documentation
+- [[Webhook Integration]] - GitHub webhook setup and handling
+- [[Deployment Guide]] - Deployment and hosting instructions
 
 ### Contributing
-- [Development Setup](Development-Setup)
-- [Code Standards](Code-Standards)
-- [Testing Guide](Testing-Guide)
+- [[Development Setup]] - Setting up local development environment
+- [[Code Standards]] - Coding guidelines and best practices
+- [[Testing Guide]] - Testing strategy and implementation
 
 ## Getting Started
 
@@ -81,15 +81,14 @@ The bot follows a modular architecture designed for reliability and maintainabil
 ```
 flexrpl-discord-bot/
 ├── src                  # Source code
-│   ├── bot              # Discord bot implementation
-│   ├── handlers         # Webhook and event handlers
-│   └── utils            # Utility functions and helpers
-├── tests                # Test suite
-│   ├── bot              # Bot functionality tests
-│   ├── handlers         # Handler tests
-│   └── utils            # Utility function tests
-└── docs                  
-# Additional documentation
+│   ├── bot             # Discord bot implementation
+│   ├── handlers        # Webhook and event handlers
+│   └── utils           # Utility functions and helpers
+├── tests               # Test suite
+│   ├── bot             # Bot functionality tests
+│   ├── handlers        # Handler tests
+│   └── utils           # Utility function tests
+└── docs                # Additional documentation
 ```
 
 ### Testing
@@ -108,11 +107,11 @@ We follow strict Python standards using:
 
 ## Command Reference
 
-See our [Command Reference](Command-Reference) guide for detailed bot commands documentation.
+See our [[Command Reference]] guide for detailed bot commands documentation.
 
 ## Deployment Guide
 
-See our [Deployment Guide](Deployment-Guide) for details on hosting and configuration.
+See our [[Deployment Guide]] for details on hosting and configuration.
 
 ## Support
 
@@ -126,3 +125,5 @@ This project is licensed under the MIT License - see the [LICENSE](https://githu
 ---
 
 *This documentation is maintained by the fleXRP team.*
+
+[[_TOC_]]
